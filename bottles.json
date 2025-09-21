@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask Standard Mouth",
+    "brand": "Hydro Flask",
+    "image_urls": [
+      "https://example.com/images/hydroflask1.jpg",
+      "https://example.com/images/hydroflask1_side.jpg"
+    ],
+    "capacity_liters": 0.71,
+    "material": "Stainless Steel",
+    "lifespan_years": 10,
+    "price_usd": 35.95
+  },
+  {
+    "id": 2,
+    "name": "Nalgene Wide Mouth",
+    "brand": "Nalgene",
+    "image_urls": [
+      "https://example.com/images/nalgene1.jpg",
+      "https://example.com/images/nalgene1_side.jpg"
+    ],
+    "capacity_liters": 1.0,
+    "material": "BPA-Free Plastic",
+    "lifespan_years": 8,
+    "price_usd": 14.95
+  },
+  {
+    "id": 3,
+    "name": "CamelBak Chute Mag",
+    "brand": "CamelBak",
+    "image_urls": [
+      "https://example.com/images/camelbak1.jpg",
+      "https://example.com/images/camelbak1_side.jpg"
+    ],
+    "capacity_liters": 0.75,
+    "material": "BPA-Free Plastic",
+    "lifespan_years": 7,
+    "price_usd": 16.00
+  },
+  {
+    "id": 4,
+    "name": "S’well Traveler",
+    "brand": "S’well",
+    "image_urls": [
+      "https://example.com/images/swell1.jpg",
+      "https://example.com/images/swell1_side.jpg"
+    ],
+    "capacity_liters": 0.47,
+    "material": "Stainless Steel",
+    "lifespan_years": 10,
+    "price_usd": 30.00
+  },
+  {
+    "id": 5,
+    "name": "Klean Kanteen Classic",
+    "brand": "Klean Kanteen",
+    "image_urls": [
+      "https://example.com/images/klean1.jpg",
+      "https://example.com/images/klean1_side.jpg"
+    ],
+    "capacity_liters": 0.8,
+    "material": "Stainless Steel",
+    "lifespan_years": 12,
+    "price_usd": 25.00
+  }
+]
